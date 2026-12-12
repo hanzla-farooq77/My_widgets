@@ -1,17 +1,17 @@
-# widgets
+Revising Flutter Widgets 📱
 
-Revising Flutter Widgets
+A hands-on practice project for revising important Flutter widgets, Material 3 components and responsive UI, one small example at a time.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Revise the core widgets used in everyday app screens
+Explore modern Material 3 components
+Build layouts that adapt to phones and tablets
+Compare setState with basic Bloc state management
+🧩 Topics
+Widget	Purpose
+SegmentedButton	Pick from a few options
+showModalBottomSheet	Actions in a bottom panel
+AnimatedContainer	Simple implicit animations
+CustomScrollView / SliverAppBar	Collapsing headers and combined scrolling
+NavigationBar	Bottom navigation
+SearchAnchor	Search with suggestions
+FilterChip	Selectable filters
